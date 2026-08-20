@@ -1,0 +1,6 @@
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+✓ MongoDB connected successfully
+✓ Server running on http://localhost:5000
+✓ Environment:  development
+✓ Widget:       http://localhost:5000/widget.js
+✓ Chat API:     POST http://localhost:5000/api/chat
